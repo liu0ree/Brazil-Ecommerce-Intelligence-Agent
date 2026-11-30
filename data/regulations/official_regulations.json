@@ -1,0 +1,127 @@
+[
+  {
+    "doc_id": "REG_ANATEL_001",
+    "authority": "ANATEL (Agência Nacional de Telecomunicações - 巴西国家电信局)",
+    "regulation_code": "Resolução ANATEL nº 715/2019",
+    "title": "电信产品合格评定与强制型号核准规则 (Regulamento de Avaliação da Conformidade e de Homologação de Produtos para Telecomunicações)",
+    "effective_date": "2020-04-22",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["bluetooth_earphones", "smartwatches", "wireless_routers"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment", "cross_border_b2c"],
+    "official_url": "https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos",
+    "summary_cn": "所有在巴西境内销售或使用的具备射频发射功能（蓝牙 Bluetooth、Wi-Fi、蜂窝通信）的电信产品，必须通过 ANATEL 指定的指定认证机构 (OCD) 测试并获得 Homologação（型号核准证书）及专属核准编码，未认证产品在海关查验及电商平台销售均面临扣押与下架风险。",
+    "actionable_checklist": [
+      "确认产品无线模块（蓝牙/Wi-Fi）是否已完成巴西本地 OCD 实验室射频测试（辐射杂散、发射功率、频段合规）。",
+      "在产品本体（或电子标签 E-label）及外包装上规范印制 ANATEL 核准号及条形码标识。",
+      "若在 Mercado Livre / Amazon BR 等本地仓销售，必须在后台上传有效的 Certificado de Homologação 编号。"
+    ],
+    "boundary_note": "仅针对具有主动射频发射功能的设备；纯有线无射频功能的普通耳机不适用此射频核准。"
+  },
+  {
+    "doc_id": "REG_ANATEL_002",
+    "authority": "ANATEL (巴西国家电信局)",
+    "regulation_code": "Resolução ANATEL nº 740/2020 & Ato nº 77/2021",
+    "title": "电信设备网络安全强制性技术要求 (Requisitos de Segurança Cibernética para Equipamentos para Telecomunicações)",
+    "effective_date": "2021-07-06",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["wireless_routers"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment"],
+    "official_url": "https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1499-resolucao-740",
+    "summary_cn": "针对接入公共电信网络的终端与路由设备（重点覆盖无线路由器、CPE、光猫），ANATEL 强制要求在合格评定中提交网络安全合规声明与漏洞管理测试，禁止设备出厂使用全网通用弱默认密码，要求具备固件安全更新机制。",
+    "actionable_checklist": [
+      "核查无线路由器出厂默认管理密码是否为每台设备独立随机生成（禁止统一 admin/1234）。",
+      "准备厂商网络安全合规声明（Declaração de Conformidade de Segurança Cibernética）及漏洞响应机制说明。",
+      "确认支持 2.4GHz / 5GHz / Wi-Fi 6 (6GHz) 频段功率限制符合巴西本地最新技术规范（Ato nº 14448）。"
+    ],
+    "boundary_note": "主要约束具备联网路由转发能力的终端设备，普通纯蓝牙音频接收器不触发路由器级网络安全审查。"
+  },
+  {
+    "doc_id": "REG_ANATEL_003",
+    "authority": "ANATEL (巴西国家电信局)",
+    "regulation_code": "Ato ANATEL nº 955/2018 & 电池安全补充规范",
+    "title": "便携式锂电池及充电盒安全测试要求 (Requisitos Técnicos para Avaliação da Conformidade de Baterias de Lítio)",
+    "effective_date": "2019-02-01",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["bluetooth_earphones", "smartwatches"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment"],
+    "official_url": "https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos",
+    "summary_cn": "内置可充电锂电池的便携消费电子产品（如 TWS 蓝牙耳机及充电仓、智能手表）在申请 ANATEL 认证时，除射频部分外，还需提供锂电池电芯与电池组的电气安全测试报告（过充、短路、热冲击等）。",
+    "actionable_checklist": [
+      "向电芯/电池包供应商索取符合 IEC 62133 标准的测试报告，评估是否可转用或需在巴西本地补测。",
+      "确保航空/海运头程物流具备完整的 UN38.3 锂电池运输鉴定书与 MSDS。"
+    ],
+    "boundary_note": "若电池属于独立可拆卸且已单独取得 ANATEL 认证的型号，可引用原电池证书减少重复测试。"
+  },
+  {
+    "doc_id": "REG_LGPD_001",
+    "authority": "ANPD (Autoridade Nacional de Proteção de Dados - 巴西国家数据保护局)",
+    "regulation_code": "Lei nº 13.709/2018 (LGPD - 巴西通用数据保护法)",
+    "title": "个人敏感健康数据收集与跨境传输合规要求 (Tratamento de Dados Pessoais Sensíveis e Transferência Internacional)",
+    "effective_date": "2020-09-18",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["smartwatches"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment", "cross_border_b2c"],
+    "official_url": "https://www.gov.br/anpd/pt-br",
+    "summary_cn": "智能手表及配套手机 App 采集的心率、血氧、睡眠、运动轨迹及生物特征属于 LGPD 第 5 条定义的“个人敏感数据 (Dados Pessoais Sensíveis)”。处理此类数据必须获得巴西用户的明确、单独且知情的授权同意 (Consentimento)，若将用户数据回传至中国或境外服务器存储，还需满足 ANPD 第 19 号决议规定的数据跨境传输机制。",
+    "actionable_checklist": [
+      "配套手机 App 必须提供完整的葡萄牙语隐私政策（Política de Privacidade），明确列出健康数据采集目的与存储地点。",
+      "禁止默认勾选同意条款，必须设置独立的健康数据授权弹窗与一键注销/删除个人数据功能。",
+      "若涉及跨境服务器存储，需在隐私协议中向用户披露境外存储国别，并采用标准合同条款（SCCs）满足 ANPD 合规要求。"
+    ],
+    "boundary_note": "仅适用于通过配套 App 联网同步用户健康或位置数据的智能穿戴设备；无联网功能的纯本地计步电子表不涉及数据跨境。"
+  },
+  {
+    "doc_id": "REG_TAX_001",
+    "authority": "Receita Federal do Brasil (RFB - 巴西联邦税务局)",
+    "regulation_code": "Portaria MF nº 612/2023 & Lei nº 14.902/2024 (Remessa Conforme 合规计划)",
+    "title": "跨境电商零售直邮小包进口税制 (Programa Remessa Conforme - PRC)",
+    "effective_date": "2024-08-01",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["bluetooth_earphones", "smartwatches", "wireless_routers"],
+    "applicable_modes": ["cross_border_b2c"],
+    "official_url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessa-postal-e-expressa",
+    "summary_cn": "针对跨境直邮（B2C 小包）进入巴西的商品：加入 Remessa Conforme 计划的电商平台（如 Shopee、AliExpress、Shein、Mercado Livre CBT）在结账时直接代扣代缴税费。自 2024 年 8 月新政实施后，50 美元（含运费与保险，即 CIF 价）以下包裹征收 20% 联邦进口税 (II) + 17%（部分州已上调至 20%）州际商品服务流转税 (ICMS)；超过 50 美元至 3,000 美元的包裹征收 60% 联邦进口税（减免 20 美元固定抵扣额）+ ICMS。",
+    "actionable_checklist": [
+      "精算终端定价（含头程国际运费与保费的 CIF 总价）：尽量将入门款蓝牙耳机/智能手环控制在中国出口后 CIF ≤ 50 美元区间以享受 20% 低档关税。",
+      "对于单价超过 50 美元的中高端智能手表或高性能 Wi-Fi 6 路由器，测算 60% 关税（减 20 美元）+ ICMS 后的到岸综合税负，评估是否转向本地 B2B 备货模式。",
+      "确保商业发票如实申报 NCM 编码、商品描述与 CIF 价值，严禁低报价格引发海关罚没。"
+    ],
+    "boundary_note": "仅适用于个人自用性质的跨境邮政/快递小包直邮（单票限额 3,000 美元）；企业商业批量进口必须走 Siscomex 一般贸易清关。"
+  },
+  {
+    "doc_id": "REG_TAX_002",
+    "authority": "Receita Federal & Siscomex (巴西联邦税务局与外贸单一窗口)",
+    "regulation_code": "Regulamento Aduaneiro (Decreto nº 6.759/2009) & TEC (对外共同关税)",
+    "title": "一般贸易 (B2B) 批量进口清关与复合税制",
+    "effective_date": "现行持续更新",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["bluetooth_earphones", "smartwatches", "wireless_routers"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment"],
+    "official_url": "https://www.gov.br/siscomex/pt-br",
+    "summary_cn": "通过海运/空运批量进口至巴西本地仓（如 Mercado Livre Full 仓或自有海外仓）销售，必须由具备 RADAR 进出口资质的巴西本地法人（CNPJ）作为进口商，通过 Siscomex 系统提交进口报关单 (DUIMP/DI)。税费采用级联叠加计算，涵盖 II（进口关税）、IPI（工业产品税）、PIS/COFINS-Importação（社会一体化税）及 ICMS（州流转税）。",
+    "actionable_checklist": [
+      "核实巴西本地进口商（贸易代理或本地子公司）的 RADAR 资质额度（Expressa / Limitada / Ilimitada）是否覆盖预计货值。",
+      "委托巴西报关行（Despachante Aduaneiro）根据精确 8 位 NCM 编码（85183000 / 85176272 / 85176241）核算当期 II、IPI、PIS/COFINS 实际税率及 Ex-tarifário 减免资格。",
+      "开具本地电子税务发票（NF-e）方可入仓巴西本土电商 Full 仓。"
+    ],
+    "boundary_note": "外资主体若无巴西本地 CNPJ 公司，无法直接作为一般贸易进口商清关，需通过合规本地进口商或分销商合作。"
+  },
+  {
+    "doc_id": "REG_CDC_001",
+    "authority": "SENACON (Secretaria Nacional do Consumidor - 巴西国家消费者秘书处)",
+    "regulation_code": "Lei nº 8.078/1990 (CDC - 巴西消费者保护法 第31条与第49条)",
+    "title": "葡萄牙语产品标签说明书强制要求与线上 7 天无理由退货权",
+    "effective_date": "1991-03-11",
+    "version_status": "现行有效 (In Force)",
+    "applicable_categories": ["bluetooth_earphones", "smartwatches", "wireless_routers"],
+    "applicable_modes": ["general_trade_b2b", "local_fulfillment", "cross_border_b2c"],
+    "official_url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor",
+    "summary_cn": "根据巴西 CDC 第 31 条，所有在巴西市场向消费者提供或展示的商品，其外包装、技术规格、安全警示及使用说明书必须使用清晰准确的巴西葡萄牙语标注；第 49 条规定，凡通过互联网或电话等非实体店方式购买的商品，消费者在签收后 7 个自然日内享有无条件悔约退货权（Direito de Arrependimento），退货运费由卖家承担。",
+    "actionable_checklist": [
+      "印制包含巴西葡萄牙语（PT-BR）的彩盒包装、快速入门指南及电气安全警示。",
+      "在单位经济模型（UE）中单独预留线上退货率准备金（消费电子类建议预留 5%–10% 退货及逆向物流成本）。",
+      "明确提供法定 90 天耐用消费品最低质保（Garantia Legal）及本地售后响应通道。"
+    ],
+    "boundary_note": "适用于所有面向巴西终端自然人消费者（B2C）的销售行为，无论发货地在中国还是巴西本地。"
+  }
+]

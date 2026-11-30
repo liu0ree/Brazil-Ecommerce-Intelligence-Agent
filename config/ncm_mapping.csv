@@ -1,0 +1,7 @@
+mapping_id,category_id,category_name_en,category_name_cn,ncm_code,official_description_pt,translated_description_cn,mapping_confidence,review_status,mapping_reason,source_id
+MAP_001,bluetooth_earphones,Bluetooth Earphones,蓝牙耳机,85183000,"Fones de ouvido (Auscultadores e auriculares), mesmo combinados com um microfone","耳机和耳塞（不论是否装有麦克风）",high,approved,"巴西NCM唯一耳机子目，涵盖TWS蓝牙耳机及有线耳机（需在局限性中说明含少量有线产品）",SISCOMEX_NCM_OFFICIAL
+MAP_002,smartwatches,Smartwatches,智能手表,85176272,"De frequência inferior a 15 GHz e de taxa de transmissão inferior ou igual a 34 Mbit/s, exceto os interfones","频率低于15GHz且传输速率≤34Mbit/s的无线收发设备",high,approved,"WCO及巴西海关标准归类：具备蓝牙/Wi-Fi数据交互功能的可穿戴智能手表/手环归入此项（含部分低速蓝牙IoT模组）",SISCOMEX_NCM_OFFICIAL
+MAP_003,smartwatches,Smartwatches,智能手表,91021220,"Com caixa de plástico, exceto as reforçadas com fibra de vidro","塑料表壳电子显示器手表",low,pending_review,"传统无通信功能电子表子目，现代智能手表极少使用，仅作边缘对照不纳入主统计",SISCOMEX_NCM_OFFICIAL
+MAP_004,wireless_routers,Wireless Routers,无线路由器,85176241,"Com capacidade de conexão sem fio","具有无线连接能力的数字路由器",high,approved,"巴西NCM数字路由器（8517.62.4）下专属无线连接子目，高度匹配Wi-Fi路由器",SISCOMEX_NCM_OFFICIAL
+MAP_005,wireless_routers,Wireless Routers,无线路由器,85176277,"Outros, de frequência inferior a 15 GHz","频率低于15GHz的其他无线电收发设备",medium,pending_review,"部分Mesh路由节点、Wi-Fi中继器或无线AP可能归入此项，但混杂其他射频设备，暂不纳入主统计",SISCOMEX_NCM_OFFICIAL
+MAP_006,wireless_routers,Wireless Routers,无线路由器,85176234,"Aparelhos para comutação de pacotes de dados (switches)","数据包交换机（Switches）",high,rejected,"有线局域网交换机，不属于目标无线路由器品类，明确剔除",SISCOMEX_NCM_OFFICIAL

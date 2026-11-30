@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables & Secrets
+.env
+
+# Large Raw & Processed Data Files (Keep folder structure via .gitkeep)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.json
+data/processed/*.parquet
+data/processed/*.duckdb
+data/regulations/*.pdf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Raw API snapshots
+data/raw/*
+!data/raw/.gitkeep
